@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Happy Birthday Basundhara!</title>
+    <style>
+        /* Mobile-only detection */
+        @media screen and (min-width: 769px) {
+            body::before {
+                content: "This page is designed for mobile devices only. Please view on a mobile device.";
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: #ff9a9e;
+                color: white;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 20px;
+                font-size: 1.2rem;
+                text-align: center;
+                z-index: 9999;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            }
+        }
+
+        /* Mobile styles */
+        * {
+            -webkit-tap-highlight-color: transparent;
+            -webkit-text-size-adjust: 100%;
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            min-height: -webkit-fill-available;
+            background: radial-gradient(circle, #ff9a9e 0%, #fad0c4 99%, #fad0c4 100%);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            overflow-x: hidden;
+            color: #fff;
+            touch-action: manipulation;
+        }
+
+        .container {
+            text-align: center;
+            z-index: 10;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 30px 20px;
+            border-radius: 25px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            animation: fadeIn 2s ease-in-out;
+            width: 90%;
+            max-width: 500px;
+            margin: 20px auto;
+            position: relative;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin: 0 0 10px 0;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            animation: bounce 2s infinite;
+            line-height: 1.2;
+            padding: 0 10px;
+            word-wrap: break-word;
+        }
+
+        .name {
+            color: #ff4d6d;
+            font-weight: 800;
+            display: block;
+            font-size: 3.5rem;
+            letter-spacing: 3px;
+            margin: 15px 0;
+            line-height: 1.1;
+            text-shadow: 3px 3px 0 rgba(0,0,0,0.1);
+            word-wrap: break-word;
+            padding: 0 5px;
+        }
+
+        p {
+            font-size: 1.3rem;
+            margin-top: 25px;
+            padding: 0 15px;
+            line-height: 1.5;
+            font-weight: 500;
+        }
+
+        .emoji {
+            font-size: 2rem;
+            display: inline-block;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .tap-hint {
+            position: absolute;
+            bottom: 10px;
+            left: 0;
+            right: 0;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.8);
+            animation: pulse 2s infinite;
+        }
+
+        .confetti {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background-color: #f2d74e;
+            top: -10px;
+            z-index: 1;
+            pointer-events: none;
+            animation: fall linear infinite;
+            border-radius: 50%;
+        }
+
+        /* Animations optimized for mobile */
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(720deg);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-15px) scale(1.05); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9) translateY(20px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+
+        /* Landscape orientation support */
+        @media screen and (orientation: landscape) and (max-height: 600px) {
+            body {
+                padding: 10px;
+            }
+            
+            .container {
+                padding: 20px 15px;
+                margin: 10px auto;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+                margin: 0 0 5px 0;
+            }
+            
+            .name {
+                font-size: 2.8rem;
+                margin: 10px 0;
+            }
+            
+            p {
+                font-size: 1.1rem;
+                margin-top: 15px;
+            }
+        }
+
+        /* Small phones */
+        @media screen and (max-width: 350px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .name {
+                font-size: 2.8rem;
+                letter-spacing: 2px;
+            }
+            
+            p {
+                font-size: 1.1rem;
+                padding: 0 10px;
+            }
+            
+            .container {
+                padding: 25px 15px;
+            }
+        }
+
+        /* Prevent text selection */
+        .container {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Happy Birthday</h1>
+        <div class="name">BASUNDHARA</div>
+        <p>Wishing you a day filled with love, laughter, and endless cake! <span class="emoji">🎂✨</span></p>
+        <div class="tap-hint">Tap for more confetti!</div>
+    </div>
+
+    <script>
+        // Enhanced mobile touch interaction
+        let confettiCount = 50;
+        
+        function createConfetti() {
+            const colors = ['#ff4d6d', '#ff758f', '#ffb3c1', '#f2d74e', '#a2d2ff', '#bde0fe', '#ffafcc'];
+            
+            // Clean up old confetti if too many
+            const existingConfetti = document.querySelectorAll('.confetti');
+            if (existingConfetti.length > 150) {
+                for (let i = 0; i < 50; i++) {
+                    if (existingConfetti[i]) {
+                        existingConfetti[i].remove();
+                    }
+                }
+            }
+            
+            // Create new confetti
+            for (let i = 0; i < confettiCount; i++) {
+                const confetti = document.createElement('div');
+                confetti.classList.add('confetti');
+                
+                // Random position
+                confetti.style.left = Math.random() * 100 + 'vw';
+                
+                // Random size
+                const size = Math.random() * 10 + 5;
+                confetti.style.width = size + 'px';
+                confetti.style.height = size + 'px';
+                
+                // Random color
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                
+                // Random animation
+                confetti.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                confetti.style.animationDelay = Math.random() * 2 + 's';
+                
+                // Random opacity
+                confetti.style.opacity = Math.random() * 0.7 + 0.3;
+                
+                // Random shape
+                confetti.style.borderRadius = Math.random() > 0.5 ? '50%' : '0';
+                
+                document.body.appendChild(confetti);
+                
+                // Remove confetti after animation
+                setTimeout(() => {
+                    if (confetti.parentNode) {
+                        confetti.remove();
+                    }
+                }, 5000);
+            }
+        }
+        
+        // Initial confetti
+        createConfetti();
+        
+        // Touch/click for more confetti
+        document.addEventListener('touchstart', function(e) {
+            e.preventDefault();
+            createConfetti();
+            
+            // Add vibration if supported
+            if (navigator.vibrate) {
+                navigator.vibrate(50);
+            }
+            
+            // Touch feedback animation
+            const container = document.querySelector('.container');
+            container.style.transform = 'scale(0.98)';
+            setTimeout(() => {
+                container.style.transform = 'scale(1)';
+            }, 150);
+        });
+        
+        // Also support click for compatibility
+        document.addEventListener('click', function() {
+            createConfetti();
+        });
+        
+        // Handle device orientation for fun effect
+        window.addEventListener('deviceorientation', function(e) {
+            const container = document.querySelector('.container');
+            const tiltX = e.gamma / 20; // -90 to 90 degrees
+            const tiltY = e.beta / 40;  // -180 to 180 degrees
+            
+            container.style.transform = `perspective(1000px) rotateY(${tiltX}deg) rotateX(${tiltY}deg)`;
+        });
+        
+        // Auto-create confetti every few seconds
+        setInterval(() => {
+            if (Math.random() > 0.7) {
+                createConfetti();
+            }
+        }, 3000);
+        
+        // Prevent context menu on long press
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+            return false;
+        });
+    </script>
+</body>
+</html>
